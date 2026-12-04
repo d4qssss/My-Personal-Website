@@ -542,3 +542,22 @@ Ziele:
 - [ ] Weitere Übungsaufgaben selbstständig lösen und kontrollieren, ob ich den Stoff richtig verstanden habe
 - [ ] An meiner persönlichen Website weiterarbeiten und den Contact-Bereich fertigstellen
 - [ ] Den Modeling- und Dance-Bereich weiter verbessern, passende Bilder auswählen und das Design anpassen.
+
+Gemacht:
+- [ ] 5 Präsentationen angeschaut und 8 Aufgaben gelöst;
+- [ ] gut verstanden wie man von konzeptionelles zum logisches Datenmodell kommt;
+- [ ] Sich Gedanken gemacht was ich zu den Contact Bereich einfügen will
+
+
+## 11.12
+Ziele:
+In letzter Zeit habe ich gemerkt, dass ich gerne mehr Zeit in meine C#-Kenntnisse investieren möchte. Wir haben im Unterricht schon einiges gelernt, aber ich möchte auch selbstständig neue Sachen lernen und mich beim Programmieren weiterentwickeln.
+
+Mir ist es persönlich sehr wichtig, dass ich alles, was ich neu lerne, auch wirklich gut verstehe. Ich möchte nicht einfach einen fertigen Code übernehmen, ohne genau zu wissen, warum er funktioniert. Mein persönliches Ziel ist es, irgendwann so sicher beim Programmieren zu sein, dass man mich sogar mitten in der Nacht wecken könnte und ich trotzdem selbstständig einen Code schreiben könnte.
+
+Deshalb möchte ich heute meine vier Arbeitspakete nutzen, um mich mit zwei neuen Themen in C# zu beschäftigen.
+
+- [ ] List kennenlernen (Da ich schon mit Arrays gearbeitet habe, möchte ich jetzt lernen, wie Listen in C# funktionieren und was der Unterschied zwischen einem Array und einer Liste ist)
+- [ ] Praktische Aufgaben mit Listen (selbständig ein kleines Programm mit einer Liste schreiben, vllt Einkaufsliste)
+- [ ] Dictionary kennenlernen (Aufbau, Keys, Values)
+- [ ] Praktische Erfahrungen mit Dictionary (ein kleines Programm schreiben, in dem Namen und die dazugehörigen Telefonnummern gespeichert werden)
