@@ -549,7 +549,7 @@ Gemacht:
 - [ ] Sich Gedanken gemacht was ich zu den Contact Bereich einfügen will
 
 
-## 11.12
+## 18.12
 Ziele:
 In letzter Zeit habe ich gemerkt, dass ich gerne mehr Zeit in meine C#-Kenntnisse investieren möchte. Wir haben im Unterricht schon einiges gelernt, aber ich möchte auch selbstständig neue Sachen lernen und mich beim Programmieren weiterentwickeln.
 
