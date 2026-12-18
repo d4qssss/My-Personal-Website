@@ -641,6 +641,11 @@ Ein anderer möglicher Fehler ist, dass man zweimal den gleichen Key hinzufügen
 alter.Add("Emma", 16);
 alter.Add("Emma", 17);
 ```
+Das funktioniert nicht. Wenn ich einen bestehenden Wert ändern möchte, muss ich es anders schreiben:
+```
+alter["Emma"] = 17;
+```
+Mit Dictionary bin ich noch nicht so sicher wie mit List. Deshalb möchte ich dieses Thema später nochmals genauer anschauen und mehr praktische Aufgaben dazu machen
 
 
 ## 08.01
