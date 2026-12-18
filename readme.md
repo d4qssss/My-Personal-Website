@@ -561,3 +561,92 @@ Deshalb möchte ich heute meine vier Arbeitspakete nutzen, um mich mit zwei neue
 - [ ] Praktische Aufgaben mit Listen (selbständig ein kleines Programm mit einer Liste schreiben, vllt Einkaufsliste)
 - [ ] Dictionary kennenlernen (Aufbau, Keys, Values)
 - [ ] Praktische Erfahrungen mit Dictionary (ein kleines Programm schreiben, in dem Namen und die dazugehörigen Telefonnummern gespeichert werden)
+
+Gemacht:
+- [ ] ich habe gelernt, dass man bei einer Liste im Vergleich zu einem Array einfacher neue Elemente hinzufügen oder entfernen kann, auch während das Programm läuft.
+
+Zuerst habe ich mit ganz einfachen Beispielen angefangen:
+```
+List<string> produkte = new List<string>();
+
+produkte.Add("Apfel");
+produkte.Add("Milch");
+produkte.Add("Brot");
+
+produkte.Remove("Milch");
+```
+Danach habe ich ausprobiert, wie ich alle Elemente von der Liste ausgeben kann
+```
+foreach (string produkt in produkte)
+{
+    Console.WriteLine(produkt);
+}
+```
+Dabei habe ich auch den Unterschied zwischen Length bei Arrays und Count bei Listen viel besser verstanden
+```
+Console.WriteLine(produkte.Count);
+```
+
+- [ ] Danach wollte ich nicht mehr nur einzelne Befehle ausprobieren, sondern auch ein kleines Programm selber schreiben.
+
+Ich habe mich für eine Einkaufsliste entschieden, bei der man selber Produkte eingeben und speichern kann
+```
+Console.WriteLine("Produkt eingeben:");
+string produkt = Console.ReadLine();
+
+produkte.Add(produkt);
+```
+Danach habe ich versucht verschiedene Funktionen miteinander zu kombinieren damit man Produkte nicht nur hinzufügen sondern auch löschen und anzeigen kann.
+
+Ein Problem kann zB entstehen, wenn ich auf ein Element zugreifen möchte, das gar nicht existiert
+```
+Console.WriteLine(produkte[3]);
+```
+Wenn meine Liste nur drei Elemente hat, funktioniert das nicht, weil man auch bei Listen mit dem Index 0 anfängt. Das ist immer meine grösste Schwierigkeit. 
+
+Ich habe mir für diesen Arbeitspaket etwas mehr Zeit genommen, weil ich das Programm wirklich selber schreiben wollte und nicht direkt bei jeder Schwierigkeit die fertige Lösung anschauen wollte
+
+- [ ] Danach habe ich angefangen, mich mit Dictionary zu beschäftigen. Am Anfang war mir nicht ganz klar, warum man überhaupt ein Dictionary braucht, wenn man schon Listen hat.
+
+Mit einem einfachen Beispiel habe ich dann versucht, den Unterschied besser zu verstehen
+```
+Dictionary<string, int> alter =
+    new Dictionary<string, int>();
+
+alter.Add("Emma", 16);
+alter.Add("Anna", 17);
+```
+Bei diesem Beispiel ist der Name der Key und das Alter der Value.
+
+Wenn ich jetzt das Alter von einer Person wissen möchte, kann ich direkt ihren Namen benutzen
+```
+Console.WriteLine(alter["Emma"]);
+```
+
+- [ ] Im letzten Arbeitspaket habe ich noch ein paar kleinere Sachen mit Dictionary ausprobiert.
+
+Zum Beispiel habe ich geschaut, wie man kontrollieren kann, ob ein bestimmter Key überhaupt existiert
+```
+if (alter.ContainsKey("Emma"))
+{
+    Console.WriteLine(alter["Emma"]);
+}
+else
+{
+    Console.WriteLine("Person nicht gefunden");
+}
+```
+Ein anderer möglicher Fehler ist, dass man zweimal den gleichen Key hinzufügen möchte
+```
+alter.Add("Emma", 16);
+alter.Add("Emma", 17);
+```
+
+
+## 08.01
+Ziele:
+Nach den Weihnachtsferien möchte ich wieder an meinen C#-Kenntnissen weiterarbeiten. Da ich letztes Mal mit List und Dictionary gearbeitet habe, möchte ich jetzt langsam mit einem neuen Thema anfangen, nämlich mit Klassen und Objekten. Ich habe mich damit bisher noch nicht so viel beschäftigt und möchte zuerst verstehen, wie das Ganze überhaupt funktioniert
+- [ ] Herausfinden, was eine Klasse und was ein Objekt in C# ist. Einfache Beispiele anschauen und versuchen zu verstehen, wofür man Klassen beim Programmieren überhaupt braucht
+- [ ] Versuchen, selber eine einfache Klasse zu erstellen, zum Beispiel für ein Kleidungsstück mit verschiedenen Eigenschaften wie Name, Marke, Grösse und Preis. Danach möchte ich mehrere Objekte von dieser Klasse erstellen.
+- [ ] Wenn ich mit Klassen schon relativ gut zurechtkomme, möchte ich mich mit Konstruktoren beschäftigen und verstehen, wie man damit einem Objekt direkt beim Erstellen verschiedene Werte geben kann.
+- [ ] Versuchen, ein kleines Programm für einen Secondhand-Shop zu schreiben, bei dem mehrere Kleidungsstücke als Objekte erstellt und ihre Informationen ausgegeben werden können
